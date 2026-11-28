@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ContentPilot AI - SEO Content Brief Generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>ContentPilot AI</h1>
+    <p class="tagline">Generate SEO content briefs in seconds with AI</p>
+  </header>
+  <main>
+    <form id="brief-form">
+      <div class="field">
+        <label for="niche">Niche</label>
+        <input type="text" id="niche" required placeholder="e.g. Health & Fitness">
+      </div>
+      <div class="field">
+        <label for="keyword">Primary Keyword</label>
+        <input type="text" id="keyword" required placeholder="e.g. keto diet for beginners">
+      </div>
+      <div class="field">
+        <label for="audience">Target Audience</label>
+        <input type="text" id="audience" placeholder="General audience">
+      </div>
+      <div class="field">
+        <label for="goal">Content Goal</label>
+        <select id="goal" required>
+          <option value="inform">Inform</option>
+          <option value="educate">Educate</option>
+          <option value="entertain">Entertain</option>
+          <option value="sell">Sell</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="tone">Tone</label>
+        <select id="tone" required>
+          <option value="professional">Professional</option>
+          <option value="friendly">Friendly</option>
+          <option value="playful">Playful</option>
+          <option value="authoritative">Authoritative</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="wordcount">Target Word Count</label>
+        <input type="number" id="wordcount" min="300" max="5000" value="1500" required>
+      </div>
+      <button type="submit">Generate Brief</button>
+    </form>
+    <div id="output"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
